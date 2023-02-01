@@ -6,6 +6,7 @@ Graphical Models:
 Conditional Independence Models:
 * CI ideals
 * CI statements implied by local and global markov properties of a graph
+* CI axioms and implications using PicoSAT.jl (or other SAT solvers, later)
 
 Interfacing between HomotopyContinuation.jl and OSCAR.jl:
 * conversion between ideal and modelkits
