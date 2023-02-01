@@ -11,3 +11,6 @@ Interfacing between HomotopyContinuation.jl and OSCAR.jl:
 * conversion between ideal and modelkits
 * MLdegree (for implicit and parameterized models)
 * EDdegree 
+
+Julia:
+* Unit tests and in-package documentation
