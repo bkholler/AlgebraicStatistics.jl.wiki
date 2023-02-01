@@ -1,9 +1,13 @@
 Graphical Models:
-
-
+* Ambient rings of discrete and Gaussian graphical models
+* Parameterizations and vanishing ideals of discrete and Gaussian graphical models
+* trek ideals
 
 Conditional Independence Models:
-
+* CI ideals
+* CI statements implied by local and global markov properties of a graph
 
 Interfacing between HomotopyContinuation.jl and OSCAR.jl:
-
+* conversion between ideal and modelkits
+* MLdegree (for implicit and parameterized models)
+* EDdegree 
