@@ -2,6 +2,8 @@ Graphical Models:
 * Ambient rings of discrete and Gaussian graphical models
 * Parameterizations and vanishing ideals of discrete and Gaussian graphical models
 * trek ideals
+* Lyapunov Graphical models
+* Group-Based Phylogenetic Models 
 
 Conditional Independence Models:
 * CI ideals
@@ -11,7 +13,8 @@ Conditional Independence Models:
 Interfacing between HomotopyContinuation.jl and OSCAR.jl:
 * conversion between ideal and modelkits
 * MLdegree (for implicit and parameterized models)
-* EDdegree 
+* EDdegree
+* Numerical Primality testing?
 
 Julia:
 * Unit tests and in-package documentation
